@@ -37,6 +37,7 @@
 **7. Reporting and Analytics**
 - Attendance Tracking: Track and report student attendance and activity in courses.
 - Performance Reports: Generate reports on student performance, course popularity, etc.
+- Feedback: Students can provide feedback and review on each courses after completion.
 
 **8. Accessibility Features**
 - Responsive Design: Ensure the system is accessible and usable on different devices (desktop, mobile).
