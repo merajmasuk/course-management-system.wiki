@@ -5,7 +5,7 @@
 - If a deadline is missed, user can be notified via email or notification
 
 ### 3.2 Functional requirements
-**1. User Management: **
+**1. User Management**
 - User Registration: System must allow users (students, instructors, admins) to register by providing necessary information.
 - User Login: Authenticate users with username/email and password.
 - User Roles: Define roles (admin, instructor, student) with associated permissions.
