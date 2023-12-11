@@ -1,6 +1,3 @@
-### 3.4 NONFUNCTIONAL REQUIREMENTS
-Non-functional requirements are an essential part of any software project, including a Course Management System. These requirements focus on the system's characteristics, constraints, and qualities rather than specific functionalities. Here are some non-functional requirements that you might consider for a Course Management System:
-
 **1. Performance:**
 The system should support a minimum of X concurrent users without a significant degradation in performance. Response time for critical operations (e.g., logging in, accessing course materials) should be less than 1.5 seconds.
 
