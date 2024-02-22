@@ -49,6 +49,13 @@ pipeline {
 }
 ```
 <br><br>
+
+- set **backend package.json** script following test criteria
+```
+"test": "npx jest --detectOpenHandles --forceExit"
+```
+
+- specify --forceExit otherwise test execution never stop
 - we run two stages. One for build project, Other for testing it
 - save it and click "Build Now"
 - Open Blue Ocean and Inspect pipeline workflow
